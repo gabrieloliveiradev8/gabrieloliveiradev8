@@ -1,16 +1,13 @@
-## Hi there 👋
+### Olá, eu sou Gabriel Oliveira 👋
 
-<!--
-**gabrieloliveiradev8/gabrieloliveiradev8** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Desenvolvedor focado em **Backend** e **Inteligência Artificial com Python**. Trabalho construindo APIs escaláveis, pipelines de dados e integrações com modelos de linguagem (LLMs).
 
-Here are some ideas to get you started:
+#### 🛠️ Stack Principal
+- **Linguagens:** Python, SQL
+- **Backend:** FastAPI, Django/Flask, Pydantic
+- **IA & Dados:** LangChain / OpenAI API, Scikit-learn, Pandas
+- **Infra & Banco:** PostgreSQL, Redis, Docker, Git/GitHub Actions
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 📫 Contato
+- Instagram: gabriel.sccp12
+- Email: gabrieloliveira.dev8@gmail.com
